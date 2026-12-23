@@ -1,0 +1,7 @@
+/local.php
+/.runtime/
+/backups/
+/node_modules/
+*.log
+*.sql.gz
+*.env
