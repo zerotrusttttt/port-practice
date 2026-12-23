@@ -1,0 +1,8 @@
+{
+  "name": "port-office",
+  "private": true,
+  "scripts": {
+    "build": "esbuild public/assets/app.js public/assets/forms.js public/assets/style.css --minify --outdir=public/assets --entry-names=[name].min"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
